@@ -1,0 +1,1031 @@
+{
+  "schema": "interstice.registre-conservation-reconcilie.v1",
+  "as_of": "2026-11-28",
+  "mode": "coordination_uniquement_sans_publication",
+  "titre": "Réconciliation du lot de 14 dossiers du cycle 3",
+  "source_historique": {
+    "path": "coordination/cycle3/REGISTRE_DECISIONS_EN_ATTENTE_2026-10-31.json",
+    "ref": "coordination/relieur-pilote-10-passes-20261030",
+    "notes": "La source du 31 octobre a été partiellement actualisée après sa création et conserve des statuts hétérogènes. Non écrasée."
+  },
+  "regles": [
+    "Les décisions explicites de Zout priment sur un ancien statut EN ATTENTE.",
+    "Conservation sous réserves n'est ni autorisation de publication, ni fusion, ni seconde passe.",
+    "Un dossier historique conservé dans sa fiche Google Docs n'a pas nécessairement son SHA GitHub d'octobre explicitement visé.",
+    "Les huit chantiers de chaque entrée restent ouverts ; ce registre n'exécute aucune recherche ni seconde relecture.",
+    "Les anciennes réserves, décisions et observations ne sont pas supprimées.",
+    "Aucune identité ou témoignage sensible n'est collecté ou publié."
+  ],
+  "totaux": {
+    "lot": 14,
+    "conservations_sous_reserves": 14,
+    "historiques": 7,
+    "wiki": 7,
+    "shas_candidats_explicitement_vises": 7,
+    "shas_historiques_a_reconcilier": 7,
+    "axes_ouverts_nominalement": 112,
+    "publication_autorisee": 0,
+    "fusion_autorisee": 0,
+    "seconde_passe_autorisee": 0
+  },
+  "lot": [
+    {
+      "id": "ARCH-003",
+      "title": "ARCH 003",
+      "lot_sha": "e4ac65cd9cfc8cd0705a738b04eeb6be477a4fc4",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/ARCH-003_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs ARCH-003, décision de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "AFF 331 : avis du XIe, Guillaume délégué ; pas de registres d'inscrites. Carnavalet 2020.0.36.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Affiche n°331; registres d'inscrites et réalisations non prouvés.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "ARCH-004",
+      "title": "ARCH 004",
+      "lot_sha": "611b640ce79cd53cc33aaab31cd05148ff51c71d",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/ARCH-004_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs ARCH-004, décision de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "Deux exemplaires 2020.0.154/.155 distincts ; date 18 mai sur le second ; cote incertaine retirée.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Contradiction réunion 17 mai / affiche 18 mai, variantes, mise en œuvre.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "ARCH-006",
+      "title": "ARCH 006",
+      "lot_sha": "3968fda392b84067e82f8e9175a1ab5f142cbb6f",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/ARCH-006_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs ARCH-006, décision de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "Le Prolétaire : 4 fascicules BnF ; ISSN papier 2743-2033, numérique 2743-2041 ; pagination à compléter.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Quatre fascicules, pagination, auteurs et diffusion du Prolétaire.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "ARCH-008",
+      "title": "ARCH 008",
+      "lot_sha": "d2f13f2888f1cacc7240db409f77fdf5897ffb58",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/ARCH-008_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-28",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs ARCH-008, décision de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "Manifeste 6 mai BHVP ; FICEDL est une transcription de 1874 ; proclamation adverse non attribuée.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Chronologie 3/4/6 mai, manifeste et appel conciliateur; provenance.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "ASSO-005",
+      "title": "ASSO 005",
+      "lot_sha": "657329d77fb96eb6f0fc29c58102d0ad65392f68",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/ASSO-005_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-22",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs ASSO-005, validation humaine de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "Niagara : 29 hommes en 1905, femmes invitées 1906 ; date de vote non établie, LOC/NPS.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Niagara 1905/1906, débats Trotter/Du Bois et place des femmes.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "ASSO-008",
+      "title": "ASSO 008",
+      "lot_sha": "5ede6f90fe73f26b43058835cec4995a2e38f722",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/ASSO-008_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-15",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation/poursuite éditoriale de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs ASSO-008, rappel d'accord antérieur sous réserves"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "La Marmite : règles 1868 et crédit conditionnel ; comptes et fonctionnement réel non supposés.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Statuts La Marmite ≠ comptes, repas, emplois et fonctionnement réel.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "COL-001",
+      "title": "COL 001",
+      "lot_sha": "675b1aed1ae7559a3e55ae26d6630f9e24e2f45c",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/coordination/candidats/2026-10-31/COL-001_LOT_MAXI_CANDIDAT.md",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "conservation de la fiche; correspondance exacte avec le blob GitHub du 31/10 non explicitée",
+        "sha_lot_explicitement_valide": null,
+        "source_verifiable": "Fiche Google Docs COL-001, décision de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "Soutien aux enquêtes de Wells : préface 1892 ≠ autobiographie 1970 ; montants inconnus.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Southern Horrors 1892, contributrices et sources financières.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-antifascisme-histoire-et-mecanismes",
+      "title": "wiki antifascisme histoire et mecanismes",
+      "lot_sha": "4ba89a81729574d58faeac8faa0e0c93634617f5",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-antifascisme-histoire-et-mecanismes.html",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "4ba89a81729574d58faeac8faa0e0c93634617f5",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "Éviter universalisation européenne et accusation pénale automatique.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Fascisme et classifications non pénales; internationalisation et sources.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-antiracisme-histoires-droits",
+      "title": "wiki antiracisme histoires droits",
+      "lot_sha": "9cc22b6c916baf9b21a737cf1b9139946683f23b",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-antiracisme-histoires-droits.html",
+      "legacy_status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-25",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "9cc22b6c916baf9b21a737cf1b9139946683f23b",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": {
+        "date": "2026-11-24",
+        "type": "CONSERVATION_VALIDEE",
+        "decision": "Je valide la conservation de la version candidate « Comprendre le racisme. Documenter l'égalité », SHA 9cc22b6c916baf9b21a737cf1b9139946683f23b, sous réserves documentaires et avec maintien des huit recherches ANT-R01 à ANT-R08, sans publication, fusion ni seconde passe.",
+        "sha": "9cc22b6c916baf9b21a737cf1b9139946683f23b",
+        "open_research": [
+          "ANT-R01",
+          "ANT-R02",
+          "ANT-R03",
+          "ANT-R04",
+          "ANT-R05",
+          "ANT-R06",
+          "ANT-R07",
+          "ANT-R08"
+        ],
+        "publication_authorized": false,
+        "merge_authorized": false,
+        "second_pass_authorized": false
+      },
+      "legacy_review_preserved": {
+        "date": "2026-11-24",
+        "scope": "Lecture du candidat et comparaison partielle avec main, contrôle externe ciblé ; aucune réécriture ni visa.",
+        "status": "CORRECTION_CIBLEE_RECOMMANDEE_AVANT_VISA",
+        "findings": [
+          {
+            "id": "ANT-R01",
+            "status": "OPEN_CORRECTION_IDENTIFIED",
+            "finding": "Écart 9350/9295 expliqué par actualisation des bases stabilisées, Interstats n°61 p.2 et figure 1 p.3 : 9295 en 2024, 9737 en 2025 provisoire (extraction janvier 2026), +5%. Le détail des 55 révisions individuelles n'est pas documenté.",
+            "sources": [
+              "https://www.cncdh.fr/publications/rapport-2024-sur-la-lutte-contre-le-racisme-lantisemitisme-et-la-xenophobie",
+              "https://www.dilcrah.gouv.fr/files/2026-03/IR61%20Les%20atteintes%20a%CC%80%20caracte%CC%80re%20raciste%2C%20xe%CC%81nophobe%20ou%20antireligieux%20en%202025.pdf"
+            ]
+          },
+          {
+            "id": "ANT-R02",
+            "status": "OPEN",
+            "finding": "Révision des taux de plainte VRS octobre 2026, ne pas mélanger millésimes.",
+            "sources": [
+              "https://statistiques.interieur.gouv.fr/ssmsi/publications/les-atteintes-caractere-raciste-xenophobe-ou-antireligieux-en-2025"
+            ]
+          },
+          {
+            "id": "ANT-R03",
+            "status": "OPEN",
+            "finding": "Attribuer concepts à des sources spécialisées, notamment Crenshaw 1989 pour intersectionnalité.",
+            "sources": [
+              "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"
+            ]
+          },
+          {
+            "id": "ANT-R04",
+            "status": "OPEN",
+            "finding": "Distinguer histoire des racismes et résistances, étayer par sources situées et voix concernées."
+          },
+          {
+            "id": "ANT-R05",
+            "status": "OPEN",
+            "finding": "Documenter discriminations quotidiennes par TeO2, testings et études sectorielles.",
+            "sources": [
+              "https://www.insee.fr/fr/information/4172158",
+              "https://www.defenseurdesdroits.fr/jeunesses-et-discriminations-fondees-sur-lorigine-repondre-limperatif-degalite-1070"
+            ]
+          },
+          {
+            "id": "ANT-R06",
+            "status": "OPEN",
+            "finding": "Préciser droit direct/indirect, justification légitime et proportionnée, recours et limites, revue juriste.",
+            "sources": [
+              "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000018877783/"
+            ]
+          },
+          {
+            "id": "ANT-R07",
+            "status": "OPEN",
+            "finding": "Protection des témoignages : aucun dépôt sensible sur GitHub public, canal confidentiel non garanti."
+          },
+          {
+            "id": "ANT-R08",
+            "status": "OPEN",
+            "finding": "Anti-doublons Wikipédia et raccordement BIO-001 COL-001 FN-031 FN-069, sans prétendre publication.",
+            "sources": [
+              "https://fr.wikipedia.org/wiki/Racisme",
+              "https://fr.wikipedia.org/wiki/Antiracisme"
+            ]
+          }
+        ],
+        "publication_authorized": false,
+        "merge_authorized": false
+      },
+      "reserves": "Voix concernées et liens FN/BIO/COL sans prétendre des fiches publiques.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": [
+        "ANT-R01",
+        "ANT-R02",
+        "ANT-R03",
+        "ANT-R04",
+        "ANT-R05",
+        "ANT-R06",
+        "ANT-R07",
+        "ANT-R08"
+      ],
+      "focus_non_resolu": "Chiffres CNCDH/SSMSI, voix concernées, canaux publics ≠ confidentiels.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-decision-collective",
+      "title": "wiki decision collective",
+      "lot_sha": "e035ce0cf0b97c1b9ae985a2e7eb1e9753e4630c",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-decision-collective.html",
+      "legacy_status": "PRET_A_SOUMETTRE_NON_APPROUVE",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "e035ce0cf0b97c1b9ae985a2e7eb1e9753e4630c",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": null,
+      "legacy_review_preserved": null,
+      "reserves": "PR44 éditorial + navigation PR35 ; pas de recours fictif ni règles adoptées.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": null,
+      "focus_non_resolu": "Pouvoir informel, consentement, absence de recours confidentiel attesté.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-feminismes-histoire-egalite",
+      "title": "wiki feminismes histoire egalite",
+      "lot_sha": "fd3fb96439560ba23a990b310d74b1d96e5f3f26",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-feminismes-histoire-egalite.html",
+      "legacy_status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-28",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "fd3fb96439560ba23a990b310d74b1d96e5f3f26",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": {
+        "date": "2026-11-24",
+        "type": "CONSERVATION_VALIDEE",
+        "decision": "Je valide la conservation de la version candidate « Féminismes : comprendre, transmettre, documenter », SHA fd3fb96439560ba23a990b310d74b1d96e5f3f26, sous réserves documentaires, historiques et juridiques, avec maintien des huit recherches FEM-R01 à FEM-R08, sans publication, fusion ni seconde passe.",
+        "sha": "fd3fb96439560ba23a990b310d74b1d96e5f3f26",
+        "open_research": [
+          "FEM-R01",
+          "FEM-R02",
+          "FEM-R03",
+          "FEM-R04",
+          "FEM-R05",
+          "FEM-R06",
+          "FEM-R07",
+          "FEM-R08"
+        ],
+        "publication_authorized": false,
+        "merge_authorized": false,
+        "second_pass_authorized": false
+      },
+      "legacy_review_preserved": {
+        "date": "2026-11-24",
+        "scope": "Lecture intégrale du candidat HTML et contrôle ciblé de sources web, pas de collation exhaustive ni de tests d'accessibilité. 25 fiches introductives, six familles.",
+        "status": "CORRECTIONS_CIBLEES_RECOMMANDEES",
+        "findings": [
+          {
+            "id": "FEM-R01",
+            "finding": "Suffrage 1944/1945 confirmé pour la métropole, préciser exclusions coloniales, notamment femmes de statut civil local en Algérie : droit en principe 1947, exercice 1958.",
+            "sources": [
+              "https://eduscol.education.gouv.fr/6594/le-29-avril-1945-les-francaises-votent",
+              "https://www.senat.fr/rap/r14-672/r14-6724.html"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R02",
+            "finding": "Revenu salarial 21,8%, salaire EQTP 14%, volume annuel 9,1% : champ Insee Focus 377 France hors Mayotte, emploi principal privé, exclusions détaillées; pas de mesure directe de discrimination à poste égal.",
+            "sources": [
+              "https://www.insee.fr/fr/statistiques/8743657"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R03",
+            "finding": "Compléter chronologie IVG par constitution du 8 mars 2024; accès effectif et droit applicable à vérifier.",
+            "sources": [
+              "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049251463"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R04",
+            "finding": "Ajouter loi du 6 novembre 2025 sur définition pénale du viol et agressions sexuelles, revue Juriste, actualisation des dispositifs 17/112/114/3919 et protection des témoignages.",
+            "sources": [
+              "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533258",
+              "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954?lang=fr"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R05",
+            "finding": "Attribuer intersectionnalité à Crenshaw 1989; pluralité des courants et histoires non européennes, sources locales.",
+            "sources": [
+              "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/",
+              "https://catalogue.bnf.fr/ark:/12148/cb46602585d"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R06",
+            "finding": "Documenter travail domestique et charge mentale avec enquêtes datées, ne pas actualiser fictivement les mesures 2010.",
+            "sources": [
+              "https://www.insee.fr/fr/statistiques/2123967",
+              "https://www.insee.fr/fr/statistiques/8996936"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R07",
+            "finding": "Compléter sources spécifiques féminismes trans, handicap, écoféminismes et pratiques collectives; respecter auto-identification et protection des données.",
+            "sources": [],
+            "status": "OPEN"
+          },
+          {
+            "id": "FEM-R08",
+            "finding": "Anti-doublons Wikipédia, conserver portail et relier dossiers existants ARCH-002/003/004/008, ASSO-007, BIO-009/010, FN-046 sans supposer publication; droits et accessibilité à contrôler.",
+            "sources": [
+              "https://fr.wikipedia.org/wiki/F%C3%A9minisme",
+              "https://fr.wikipedia.org/wiki/Histoire_du_f%C3%A9minisme"
+            ],
+            "status": "OPEN"
+          }
+        ],
+        "publication_authorized": false,
+        "merge_authorized": false
+      },
+      "reserves": "Archives des ouvrières/Commune et travail invisible correctement référencés.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": [
+        "FEM-R01",
+        "FEM-R02",
+        "FEM-R03",
+        "FEM-R04",
+        "FEM-R05",
+        "FEM-R06",
+        "FEM-R07",
+        "FEM-R08"
+      ],
+      "focus_non_resolu": "Archives/genres, revenu salarial ≠ EQTP, statut des fiches, protections.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-lecture-croisee-travail-soin-pouvoir",
+      "title": "wiki lecture croisee travail soin pouvoir",
+      "lot_sha": "3b6f80037ed4ec1859c681d89b53d3028c3c2456",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-lecture-croisee-travail-soin-pouvoir.html",
+      "legacy_status": "V0_2_CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-28",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "3b6f80037ed4ec1859c681d89b53d3028c3c2456",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": {
+        "date": "2026-11-24",
+        "type": "CONSERVATION_VALIDEE",
+        "decision": "Je valide la conservation de la V0.2 du dossier « Qui fait vivre les communs ? », SHA-256 73fbed772c1b9f61382216f9b6645c6bfb164c797162cffee91149132c225a8d, sous réserves documentaires, avec maintien des huit recherches SOIN-R01 à SOIN-R08, du blocage R6 et de la version historique. Enregistre ma décision sans publication ni fusion et passe au prochain texte recevable et non tranché du registre.",
+        "version": "V0.2",
+        "sha256": "73fbed772c1b9f61382216f9b6645c6bfb164c797162cffee91149132c225a8d",
+        "artifact": "Interstice_Qui_fait_vivre_les_communs_V0.2_candidate.md",
+        "artifact_location": "Conversation La Relieuse ; empreinte vérifiée sur le fichier local ; texte non versé au dépôt public",
+        "historical_blob": "3b6f80037ed4ec1859c681d89b53d3028c3c2456",
+        "open_research": [
+          "SOIN-R01",
+          "SOIN-R02",
+          "SOIN-R03",
+          "SOIN-R04",
+          "SOIN-R05",
+          "SOIN-R06",
+          "SOIN-R07",
+          "SOIN-R08"
+        ],
+        "r6_block_maintained": true,
+        "publication_authorized": false,
+        "merge_authorized": false
+      },
+      "legacy_review_preserved": {
+        "date": "2026-11-24",
+        "scope": "Lecture intégrale du candidat, comparaison avec début de main et identification du blob PR44 ; lecture du chapitre Kropotkine sur Wikisource, notices bibliographiques et extraits indexés de Berenstain, article OIT, comparaison Wikipédia Travail du care. Pas de lecture intégrale revendiquée des cinq autres œuvres, pas de contrôle du serveur ni d'accessibilité.",
+        "status": "CONSERVATION_SOUS_RESERVES_RECOMMANDEE",
+        "version_main": "206f4d999dcfe12bb5d487830ad7cf02edf66780",
+        "version_pr44": "d52106115de9f1e5207d2df8799644a07faee464",
+        "findings": [
+          {
+            "id": "SOIN-R01",
+            "finding": "Kropotkine, La Conquête du pain, 2e éd. 1892 p.153–164, section II : critique du transfert des corvées entre femmes, mutualisation et liberté de préserver intimité; distinguer ses hypothèses techniques et ses présupposés historiques de résultats empiriques.",
+            "sources": [
+              "https://fr.wikisource.org/wiki/La_Conqu%C3%AAte_du_pain/Le_travail_agr%C3%A9able"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R02",
+            "finding": "Federici 2012 (notice éditeur première édition vérifiée, ISBN 9781604863338), lire chapitres sur reproduction et communs et situer divergences avec Kropotkine; distinguer thèse et rapprochement éditorial.",
+            "sources": [
+              "https://pmpress.org.uk/product/revolution-at-point-zero-housework-reproduction-and-feminist-struggle/"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R03",
+            "finding": "hooks 1994 et Freire édition anglaise Herder and Herder 1970 confirmés sur notices; collationner passages et éditions, préciser les critiques féministes et raciales de la pédagogie et les limites de la transposition aux collectifs.",
+            "sources": [
+              "https://www.routledge.com/Teaching-toTransgress-Education-as-the-Practise-of-Freedom/hooks/p/book/9780415908085",
+              "https://eric.ed.gov/?id=ED045793"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R04",
+            "finding": "Berenstain 2016, retrait note 20 en février 2024 confirmé par extrait indexé du PDF corrigé, avis DOI inaccessible lors de cette passe; ne pas utiliser la note rétractée. Ahmed 2012 notice éditeur vérifiée; étudier passages et distinguer demande libre et travail d'explication contraint.",
+            "sources": [
+              "https://doi.org/10.3998/ergo.12405314.0003.022",
+              "https://doi.org/10.3998/ergo.5640",
+              "https://www.dukeupress.edu/On-Being-Included"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R05",
+            "finding": "Ajouter Tronto Caring Democracy 2013 (notice éditeur) et OIT 29 octobre 2024 : estimation mondiale 2023, personnes 15+ hors population active en raison du soin non rémunéré, 708 millions femmes et 40 millions hommes, données 125 pays; non comparable estimation 2018 selon OIT; ne pas extrapoler aux communs.",
+            "sources": [
+              "https://nyupress.org/9780814782774/caring-democracy/",
+              "https://www.ilo.org/resource/news/unpaid-care-work-prevents-708-million-women-participating-labour-market"
+            ],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R06",
+            "finding": "Documenter pratiques réelles de soin et formation dans Union des femmes ASSO-007 et Mujeres Libres; distinguer programmes, réalisations, financement et voix des participantes.",
+            "sources": [],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R07",
+            "finding": "Développer propositions non adoptées : réduction des tâches, libre participation, accessibilité, consentement, absence de score individuel, répartition des responsabilités et distinction contribution libre/emploi/salariat.",
+            "sources": [],
+            "status": "OPEN"
+          },
+          {
+            "id": "SOIN-R08",
+            "finding": "Comparer Wikipédia Travail du care (chevauchement notionnel mais pas même lecture croisée); contrôler statut du formulaire, liens, sommaire, accessibilité, droit d'auteur et protection des personnes; aucune collecte sensible, aucun canal confidentiel réputé opérationnel.",
+            "sources": [
+              "https://fr.wikipedia.org/wiki/Travail_du_care"
+            ],
+            "status": "OPEN"
+          }
+        ],
+        "publication_authorized": false,
+        "merge_authorized": false,
+        "technical_gate": "File C25 exclut wiki-lecture-croisee-travail-soin-pouvoir de la file de réconciliation R6 (blocage documentaire), distinct du candidat Lectrice. Aucun déblocage R6, aucun visa juridique ni fonctionnalité serveur attestés."
+      },
+      "reserves": "PR44 et sommaire PR35 ; distinctions entre soin, pouvoir et droit de recours.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": [
+        "SOIN-R01",
+        "SOIN-R02",
+        "SOIN-R03",
+        "SOIN-R04",
+        "SOIN-R05",
+        "SOIN-R06",
+        "SOIN-R07",
+        "SOIN-R08"
+      ],
+      "focus_non_resolu": "Travail du soin, auteurs/éditions, note 20 Berenstain, confidentialité.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-politique-institutions-regimes",
+      "title": "wiki politique institutions regimes",
+      "lot_sha": "496c862f5c838c15edd370fc33668a34361e16d5",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-politique-institutions-regimes.html",
+      "legacy_status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "496c862f5c838c15edd370fc33668a34361e16d5",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": {
+        "date": "2026-11-24",
+        "source": "Validation explicite dans la conversation La Relieuse",
+        "decision": "Je valide la conservation de la version candidate de « Qui gouverne ? Comment le pouvoir s'organise », SHA 496c862f5c838c15edd370fc33668a34361e16d5, sous réserves documentaires, conceptuelles et fonctionnelles, avec maintien des huit chantiers ouverts, sans publication, fusion ni seconde passe.",
+        "publication_authorized": false,
+        "merge_authorized": false,
+        "second_pass_authorized": false,
+        "open_research": [
+          {
+            "id": "POL-R01",
+            "description": "Référencer précisément les articles de la Constitution.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R02",
+            "description": "Représenter les relations institutionnelles sans suggérer une hiérarchie fictive.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R03",
+            "description": "Documenter le pouvoir économique et la concentration des richesses.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R04",
+            "description": "Étudier la propriété des médias et les mécanismes d'influence.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R05",
+            "description": "Approfondir les pouvoirs policiers, militaires et administratifs.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R06",
+            "description": "Comparer les méthodes de classification démocratique et leurs limites.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R07",
+            "description": "Intégrer les formes non étatiques de gouvernance et d'organisation collective.",
+            "status": "OPEN"
+          },
+          {
+            "id": "POL-R08",
+            "description": "Tester l'accessibilité réelle des organigrammes et compléter la bibliographie.",
+            "status": "OPEN"
+          }
+        ]
+      },
+      "legacy_review_preserved": null,
+      "reserves": "V-Dem et régime semi-présidentiel : catégories situées, non accusations.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": [
+        {
+          "id": "POL-R01",
+          "description": "Référencer précisément les articles de la Constitution.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R02",
+          "description": "Représenter les relations institutionnelles sans suggérer une hiérarchie fictive.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R03",
+          "description": "Documenter le pouvoir économique et la concentration des richesses.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R04",
+          "description": "Étudier la propriété des médias et les mécanismes d'influence.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R05",
+          "description": "Approfondir les pouvoirs policiers, militaires et administratifs.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R06",
+          "description": "Comparer les méthodes de classification démocratique et leurs limites.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R07",
+          "description": "Intégrer les formes non étatiques de gouvernance et d'organisation collective.",
+          "status": "OPEN"
+        },
+        {
+          "id": "POL-R08",
+          "description": "Tester l'accessibilité réelle des organigrammes et compléter la bibliographie.",
+          "status": "OPEN"
+        }
+      ],
+      "focus_non_resolu": "Constitution, catégories V-Dem, organigramme et accessibilité.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    },
+    {
+      "id": "wiki-socialismes-communismes-anarchismes-autogestion",
+      "title": "wiki socialismes communismes anarchismes autogestion",
+      "lot_sha": "f67a0deeb060ef4ec6574d9b0d2dd3a6b7e297b0",
+      "lot_url": "https://github.com/zoutiFrutti/Interstice/blob/atelier-lectrice/8-passes-pre-sortie-20261031/wiki-socialismes-communismes-anarchismes-autogestion.html",
+      "legacy_status": "V0_2_CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "status": "CONSERVATION_VALIDEE_SOUS_RESERVES",
+      "decision_humaine": {
+        "date": "2026-11-24",
+        "nature": "CONSERVATION",
+        "perimetre": "version candidate exacte au SHA du registre",
+        "sha_lot_explicitement_valide": "f67a0deeb060ef4ec6574d9b0d2dd3a6b7e297b0",
+        "source_verifiable": "Journal des changements majeurs, décision expresse de Zout"
+      },
+      "legacy_decision_preserved": {
+        "date": "2026-11-24",
+        "type": "CONSERVATION_VALIDEE",
+        "decision": "Je valide la conservation de la V0.2 du dossier « S'organiser autrement », sous réserves documentaires, avec maintien des huit recherches SOC-R01 à SOC-R08 et conservation de la version historique. Enregistre cette décision sans publication ni fusion et passe au prochain texte recevable et non tranché du registre.",
+        "version": "V0.2",
+        "artifact": "Interstice_Sorganiser_autrement_V0.2_candidate.md",
+        "sha256": "3c0c9276036e9602adaa3c224559b1801d77d8665946b1c238751d01b61fdc7e",
+        "artifact_location": "Conversation La Relieuse uniquement ; texte non versé au dépôt public",
+        "historical_blob": "f67a0deeb060ef4ec6574d9b0d2dd3a6b7e297b0",
+        "open_research": [
+          "SOC-R01",
+          "SOC-R02",
+          "SOC-R03",
+          "SOC-R04",
+          "SOC-R05",
+          "SOC-R06",
+          "SOC-R07",
+          "SOC-R08"
+        ],
+        "publication_authorized": false,
+        "merge_authorized": false
+      },
+      "legacy_review_preserved": null,
+      "reserves": "Décret du 16 avril ≠ exécution ; autres expériences distinctes.",
+      "huit_chantiers_ouverts": true,
+      "nombre_chantiers_ouverts": 8,
+      "identifiants_recherche_anterieurs": [
+        "SOC-R01",
+        "SOC-R02",
+        "SOC-R03",
+        "SOC-R04",
+        "SOC-R05",
+        "SOC-R06",
+        "SOC-R07",
+        "SOC-R08"
+      ],
+      "focus_non_resolu": "Décret 16 avril ≠ exécution; traditions et coopératives distinctes.",
+      "publication_autorisee": false,
+      "fusion_autorisee": false,
+      "seconde_passe_autorisee": false
+    }
+  ],
+  "autres_dossiers_hors_lot": {
+    "anciens_accords_explicites": [
+      {
+        "id": "ARCH-002",
+        "sha": "f9f0b6edf09cf0e84fe7e46960f25df1a8e99dbb"
+      },
+      {
+        "id": "ARCH-007",
+        "sha": "372bfcee95f7bd4a1f37dfa9393264662050e9ba"
+      }
+    ],
+    "photographie_au_31_octobre": {
+      "a_corriger_count": 15,
+      "bloques_count": 5,
+      "a_corriger": [
+        {
+          "name": "ARCH-005_LOT_MAXI_CANDIDAT.md",
+          "sha": "ea428cd1bd4bae84a3b8dca899f26af2dd8aa1f1",
+          "objection": "Louvre : règlements 2 avril / 3 mai et publication ultérieure séparés ; mise en œuvre non prouvée."
+        },
+        {
+          "name": "ASSO-007_LOT_MAXI_CANDIDAT.md",
+          "sha": "69feddc9ca917567e8a0cba16f7689e63b912346",
+          "objection": "Comparaison courte/longue : 13/14 avril, LY22, Desprez/Ringard, paiements. La longue reste intacte."
+        },
+        {
+          "name": "COL-003_LOT_MAXI_CANDIDAT.md",
+          "sha": "49acae12b8085a229ba8b6fd22a6bbe2f8b45838",
+          "objection": "Club Saint-Ambroise ≠ journal ; pas de ratio femmes/hommes, PH22310 ≠ scène de club."
+        },
+        {
+          "name": "wiki-association-collegiale.html",
+          "sha": "a88b58162bfb3c4c3f24556dbeba123da5f48294",
+          "objection": "Loi 1901, droit local et responsabilités : validation Juriste nécessaire."
+        },
+        {
+          "name": "wiki-autonomie-materielle-savoir-faire.html",
+          "sha": "55b98d7e9615f30703b3354c113909158d7a3ab5",
+          "objection": "Lien interne mort réellement corrigé ; sécurités techniques à examiner."
+        },
+        {
+          "name": "wiki-capitalisme-classes-travail.html",
+          "sha": "ccb1808b25252049d4cdf9cd474ec96eb7fddc90",
+          "objection": "Unités, dates, care, travail migrant et statistiques à recouper."
+        },
+        {
+          "name": "wiki-culture-creation-acces-art.html",
+          "sha": "fdc3bd5c936605b5a420661591fee7a61432a3c7",
+          "objection": "Droits professionnels, usages, financement et sources spécifiques."
+        },
+        {
+          "name": "wiki-ecologie-sociale-environnement.html",
+          "sha": "99f9edba03584c8be3d659a753fae31de4fbe7b3",
+          "objection": "Historique mondial, conservation coloniale et étude alimentaire corrigés ; bibliographie détaillée manque."
+        },
+        {
+          "name": "wiki-egalite-fiches.html",
+          "sha": "3adc6d7ba610f2bbdf8c9c98453d9c8aeca4b36c",
+          "objection": "Glossaire déjà présent ; terminologie spécialisée et sources à relire."
+        },
+        {
+          "name": "wiki-egalite-genres-inclusivite.html",
+          "sha": "91ab8c36b84660110dcc68201834a891823bc177",
+          "objection": "Carte accessible au clavier et sans JavaScript : tests à réaliser."
+        },
+        {
+          "name": "wiki-financements-culture-spectacle.html",
+          "sha": "3018a7c430bea6bdc75b63f1468afa2935c9be63",
+          "objection": "Répertoire documentaire, pas guichets ouverts garantis ; calendriers à contrôler."
+        },
+        {
+          "name": "wiki-handicap-validisme-neurodiversite.html",
+          "sha": "a097d59238d2263e71363cad58131490f84f1089",
+          "objection": "Autodétermination, démarches et non-divulgation du diagnostic."
+        },
+        {
+          "name": "wiki-justice-prisons-abolitionnisme.html",
+          "sha": "928ac4bc95b2aec7548cdbacd52cb75ce03fc4cc",
+          "objection": "Statistiques carcérales et recours datés, critiques abolitionnistes attribuées."
+        },
+        {
+          "name": "wiki-liberte-numerique-ia-surveillance.html",
+          "sha": "68437e9290bfcc35bbcaca4a804867d2c4768ccc",
+          "objection": "Sobriété d'IA distribuée = hypothèse à mesurer, pas résultat démontré."
+        },
+        {
+          "name": "wiki-patriarcat-histoire-mecanismes.html",
+          "sha": "2363844fdb24cbe42711e87100ca3241a306cb95",
+          "objection": "Théories d'origine discutées, statistiques et violences à contextualiser."
+        }
+      ],
+      "bloques": [
+        {
+          "name": "wiki-education-enfance-protection.html",
+          "sha": "ff4a1b2cf13832dfc1050ce85d1b0d359c9f5e8a",
+          "objection": "Protection des mineurs et procédures sensibles : avis spécialisé requis."
+        },
+        {
+          "name": "wiki-frontieres-migrations-colonialisme.html",
+          "sha": "058e3629b172d88461a6d394c35809582739b6a6",
+          "objection": "Asile, notifications et délais variables ; revue Juriste indispensable."
+        },
+        {
+          "name": "wiki-logement-habitat-droit-ville.html",
+          "sha": "6a10c4a53d42debfd06526dd962cdc2fe502bd0a",
+          "objection": "Différences commandement payer/quitter, DALO/DAHO, avis juridique requis."
+        },
+        {
+          "name": "wiki-police-deces-memoire.html",
+          "sha": "f0dda721586ac4c5e76400b1b1ecbeba714cf684",
+          "objection": "Relevés et décisions, réputation, confidentialité et rectification à assurer."
+        },
+        {
+          "name": "wiki-sante-psychiatrie-autonomie-soins.html",
+          "sha": "a7e026c3a66fd9d97a695db3bade1e86a89ff7ae",
+          "objection": "Droits de santé et soins non consentis : avis sanitaire/juridique requis."
+        }
+      ]
+    },
+    "disclaimer": "Les 15 à corriger et les 5 bloqués ne sont PAS des statuts réaudités au 28 novembre. Les accords ARCH-002/007 sont distincts et leurs réserves persistent."
+  },
+  "chantiers_communs": [
+    {
+      "id": "COMM-01",
+      "priorite": "P0",
+      "theme": "Protection des données et contributions",
+      "sujets": [
+        "wiki-decision-collective",
+        "wiki-antiracisme-histoires-droits",
+        "wiki-feminismes-histoire-egalite",
+        "wiki-lecture-croisee-travail-soin-pouvoir"
+      ],
+      "objectif": "Distinguer canal public et confidentiel, droits réels et projets, consentement, minimisation et non-divulgation.",
+      "sortie_coordination": "matrice des risques et des canaux; avis Juriste requis pour suite"
+    },
+    {
+      "id": "COMM-02",
+      "priorite": "P0",
+      "theme": "Droits et provenance",
+      "sujets": [
+        "ARCH-003",
+        "ARCH-004",
+        "ARCH-006",
+        "ARCH-008",
+        "ASSO-005",
+        "ASSO-008",
+        "COL-001"
+      ],
+      "objectif": "Contrôler licence de chaque document, identité de chaque image et droits de reproduction.",
+      "sortie_coordination": "tableau source/cote/licence/statut sans réutilisation d'images"
+    },
+    {
+      "id": "COMM-03",
+      "priorite": "P1",
+      "theme": "Intentions historiques versus réalisations",
+      "sujets": [
+        "ARCH-003",
+        "ARCH-004",
+        "ARCH-008",
+        "ASSO-008",
+        "COL-001",
+        "wiki-socialismes-communismes-anarchismes-autogestion",
+        "wiki-feminismes-histoire-egalite",
+        "wiki-lecture-croisee-travail-soin-pouvoir"
+      ],
+      "objectif": "Comparer affiches/décrets/statuts à registres/comptes/activités attestées; conserver les contradictions 17/18 et 3/4/6 mai.",
+      "sortie_coordination": "tableau preuves et contradicteurs, sans seconde passe des dossiers"
+    },
+    {
+      "id": "COMM-04",
+      "priorite": "P1",
+      "theme": "Bibliographies, textes et éditions",
+      "sujets": [
+        "ARCH-006",
+        "wiki-lecture-croisee-travail-soin-pouvoir",
+        "wiki-decision-collective",
+        "wiki-socialismes-communismes-anarchismes-autogestion"
+      ],
+      "objectif": "Contrôler éditions, passages, citations et correction de la seule note 20 de Berenstain.",
+      "sortie_coordination": "registre bibliographique primaire/notice/réserve"
+    },
+    {
+      "id": "COMM-05",
+      "priorite": "P1",
+      "theme": "Statistiques, catégories et droit actualisé",
+      "sujets": [
+        "wiki-antiracisme-histoires-droits",
+        "wiki-feminismes-histoire-egalite",
+        "wiki-politique-institutions-regimes"
+      ],
+      "objectif": "Confronter millésimes CNCDH/SSMSI, Insee, V-Dem, champs méthodologiques, textes juridiques.",
+      "sortie_coordination": "tableau valeur/unité/période/périmètre/source/incertitude"
+    },
+    {
+      "id": "COMM-06",
+      "priorite": "P1",
+      "theme": "Intégration, accessibilité et liens",
+      "sujets": [
+        "wiki-decision-collective",
+        "wiki-politique-institutions-regimes",
+        "wiki-lecture-croisee-travail-soin-pouvoir"
+      ],
+      "objectif": "Réconcilier PR #35/#44 et candidats/main sans fusion; tester ultérieurement Android, clavier, lecteur écran et ancres.",
+      "sortie_coordination": "matrice de dépendances et plan de QA, sans exécuter des tests non autorisés"
+    },
+    {
+      "id": "COMM-07",
+      "priorite": "P2",
+      "theme": "Couverture internationale et anti-doublons",
+      "sujets": [
+        "wiki-antifascisme-histoire-et-mecanismes",
+        "wiki-socialismes-communismes-anarchismes-autogestion",
+        "wiki-antiracisme-histoires-droits",
+        "wiki-feminismes-histoire-egalite"
+      ],
+      "objectif": "Accroître sources non européennes et comparer Wikipédia, encyclopédie et fiches sans nouvelles publications.",
+      "sortie_coordination": "matrice couverture/source/doublon/lacune"
+    }
+  ],
+  "suivi": {
+    "journal": "Journal des changements majeurs — Interstice, section clôture du 28 novembre 2026",
+    "bilan": "Interstice — Bilan de clôture des conservations du lot de 14 textes — 28 novembre 2026",
+    "etat": "Coordination prête; aucune correction éditoriale engagée."
+  }
+}
