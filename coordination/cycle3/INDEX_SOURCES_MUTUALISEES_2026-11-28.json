@@ -1,0 +1,203 @@
+{
+  "schema": "interstice.index-sources-mutualisees.v0.1",
+  "date": "2026-11-28",
+  "portee": "Coordination des sept candidats historiques du lot ; aucune intégration Médiathèque, aucune seconde passe",
+  "sources": [
+    {
+      "id": "SRC-PARIS-MUSEES-AFF331-2020-0-36",
+      "titre": "Affiche n°331, 15 mai 1871, avis XIe arrondissement",
+      "institution": "Musée Carnavalet / Paris Musées",
+      "cote": "2020.0.36",
+      "url": "https://parismuseescollections.paris.fr/de/node/928737",
+      "usages": [
+        "ARCH-003",
+        "ARCH-004"
+      ],
+      "etat_consultation": "Notice et transcription référencées dans candidat, image non collationnée ici",
+      "droits": "inconnus_pour_fichier_image",
+      "attention": "N°331 distinct des affiches n°342 et n°373",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-PARIS-MUSEES-AFF342-2020-0-154",
+      "titre": "Affiche n°342, exemplaire 2020.0.154",
+      "institution": "Musée Carnavalet / Paris Musées",
+      "cote": "2020.0.154",
+      "url": "https://parismuseescollections.paris.fr/en/node/928731",
+      "usages": [
+        "ARCH-004"
+      ],
+      "etat_consultation": "Notice citée ; comparaison visuelle à réaliser",
+      "droits": "CC0_signale_dans_candidat_non_recontrole",
+      "attention": "Exemplaire distinct de 2020.0.155, pas d'image intégrée",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-PARIS-MUSEES-AFF342-2020-0-155",
+      "titre": "Affiche n°342, exemplaire 2020.0.155",
+      "institution": "Musée Carnavalet / Paris Musées",
+      "cote": "2020.0.155",
+      "url": "https://parismuseescollections.paris.fr/en/node/928734",
+      "usages": [
+        "ARCH-004",
+        "ARCH-003"
+      ],
+      "etat_consultation": "Notice citée ; date 18 mai à contextualiser",
+      "droits": "CC0_signale_dans_candidat_non_recontrole",
+      "attention": "Exemplaire distinct de 2020.0.154",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-PARIS-MUSEES-AFF373-AFF5721",
+      "titre": "Affiche n°373, 20 mai 1871",
+      "institution": "Musée Carnavalet / Paris Musées",
+      "cote": "AFF5721",
+      "url": "https://parismuseescollections.paris.fr/de/node/651845",
+      "usages": [
+        "ARCH-003"
+      ],
+      "etat_consultation": "Notice contextuelle citée",
+      "droits": "inconnus_pour_fichier_image",
+      "attention": "Ne pas substituer à n°331",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-BNF-PROLETAIRE-CB328445424",
+      "titre": "Le Prolétaire, périodique mai 1871",
+      "institution": "Bibliothèque nationale de France",
+      "cote": "cb328445424 ; NUMP-22102",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb328445424",
+      "usages": [
+        "ARCH-006"
+      ],
+      "etat_consultation": "Notice bibliographique ; quatre fascicules non collationnés intégralement",
+      "droits": "inconnus_pour_numerisation",
+      "attention": "ISSN papier et numérique différents, même journal",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-PARIS-MUSEES-PH22310",
+      "titre": "Portrait de Françoise André, épouse Humbert",
+      "institution": "Musée Carnavalet / Paris Musées",
+      "cote": "PH22310",
+      "url": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-francoise-andre-epouse-humbert-membre-de-la-commune-1871",
+      "usages": [
+        "ARCH-006"
+      ],
+      "etat_consultation": "Notice citée, identité historique à examiner",
+      "droits": "inconnus_pour_fichier_image",
+      "attention": "Portrait ≠ photographie d'une séance du Club des prolétaires",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-BHVP-AFF270-2-AFF-003190",
+      "titre": "Manifeste du 6 mai 1871, affiche n°270",
+      "institution": "Bibliothèque historique de la Ville de Paris",
+      "cote": "2-AFF-003190",
+      "url": "https://bibliotheques-specialisees.paris.fr/ark:/73873/pf0001486813",
+      "usages": [
+        "ARCH-008"
+      ],
+      "etat_consultation": "Exemplaire signalé au catalogue ; transcription/reproduction tierces à distinguer",
+      "droits": "inconnus_pour_scan_et_reproduction_commons",
+      "attention": "Non remplacer par affiches du 3 ou 4 mai",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-LOC-NAACP-PRELUDE",
+      "titre": "NAACP: A Century in the Fight for Freedom, Prelude",
+      "institution": "Library of Congress",
+      "cote": "Exposition institutionnelle — document de synthèse",
+      "url": "https://www.loc.gov/exhibits/naacp/prelude.html",
+      "usages": [
+        "ASSO-005",
+        "COL-001"
+      ],
+      "etat_consultation": "Page institutionnelle citée dans deux dossiers",
+      "droits": "aucun_fichier_image_selectionne",
+      "attention": "Contexte commun, faits Niagara et soutien Wells distincts",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-BHVP-MARCEL-CERF-4-MS-FS-23-010",
+      "titre": "Fonds Marcel Cerf, dossier La Marmite",
+      "institution": "Bibliothèque historique de la Ville de Paris",
+      "cote": "4-MS-FS-23-010",
+      "url": null,
+      "usages": [
+        "ASSO-008"
+      ],
+      "etat_consultation": "Catalogue signalé, pièces non consultées",
+      "droits": "non_etablis",
+      "attention": "Ne pas prétendre avoir consulté le contenu du fonds",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-MACOMMUNE-LA-MARMITE-1868",
+      "titre": "Transcription des statuts de La Marmite, 19 janvier 1868",
+      "institution": "Site de l'historienne Michèle Audin",
+      "cote": "Article et transcription secondaire",
+      "url": "https://macommunedeparis.com/2018/08/01/statuts-de-la-marmite-19-janvier-1868/",
+      "usages": [
+        "ASSO-008"
+      ],
+      "etat_consultation": "Transcription citée, original à collationner",
+      "droits": "reproduction_texte_contemporain_non_etablie",
+      "attention": "Transcription moderne ≠ scan ni licence des pièces originales",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-WELLS-SOUTHERN-HORRORS-1892",
+      "titre": "Southern Horrors: Lynch Law in All Its Phases (1892), préface",
+      "institution": "Project Gutenberg (transcription)",
+      "cote": "Édition 1892 — provenance du scan non certifiée par cette fiche",
+      "url": "https://www.gutenberg.org/files/14975/14975-h/14975-h.htm",
+      "usages": [
+        "COL-001"
+      ],
+      "etat_consultation": "Préface originale citée, édition et transcription à rapprocher",
+      "droits": "edition_et_reproduction_a_verifier",
+      "attention": "Préface 1892 ne contient pas une comptabilité exhaustive des soutiens",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    },
+    {
+      "id": "SRC-WELLS-AUTOBIOGRAPHIE-1970",
+      "titre": "Crusade for Justice: The Autobiography of Ida B. Wells (éd. 1970)",
+      "institution": "University of Chicago Press — édition posthume",
+      "cote": "Édition Alfreda M. Duster, 1970",
+      "url": null,
+      "usages": [
+        "COL-001"
+      ],
+      "etat_consultation": "Cité par source secondaire, pagination non contrôlée",
+      "droits": "edition_1970_protegee_ou_a_qualifier",
+      "attention": "Ne pas assimiler autobiographie 1970 à un témoignage rédigé/publié en 1892",
+      "reproduction_autorisee_par_cet_audit": false,
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+    }
+  ],
+  "totaux": {
+    "identifiants_proposes": 12,
+    "dossiers_historiques": 7,
+    "images_importees": 0,
+    "licences_individuelles_verifiees_par_cet_audit": 0
+  },
+  "regles": [
+    "Ces IDs sont nouveaux dans ce fichier et ne sont pas déclarés créés dans le catalogue central des 219 objets/71 notices.",
+    "Une source citée dans deux dossiers n'est pas deux pièces différentes.",
+    "La cote et les crédits photo sont à rapprocher de l'exemplaire exact ; si l'authenticité ou les droits sont incertains, ne pas afficher d'image.",
+    "Ne pas déduire une licence d'une date ancienne de publication ou d'une fiche publique.",
+    "Le présent index ne clôt aucune des huit recherches ouvertes par dossier."
+  ]
+}
