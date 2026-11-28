@@ -74,3 +74,15 @@ Les travaux déjà présents dans les fiches ARCH/ASSO/COL/FN/BIO et les pages W
 - [ ] Fusion, déploiement, nouvelle publication : **non effectués, non autorisés**.
 
 **Conclusion :** réconciliation de coordination terminée sur une branche de travail ; décisions de conservation du lot closes ; travaux scientifiques, juridiques, graphiques et techniques toujours ouverts.
+
+## Exécution ciblée P0 du 28 novembre 2026 — contrôle statique terminé, garanties non certifiées
+
+La Relieuse a exécuté un **pré-audit de coordination** sur les risques P0. Livrables créés sur cette seule branche, avec références et niveaux de preuve :
+
+- [P0 — Pré-audit de confidentialité des contributions](P0_AUDIT_CONFIDENTIALITE_CONTRIBUTIONS_2026-11-28.md) : inspection statique des formulaires et scripts publics, examen des mentions de confidentialité et des canaux, huit constats CONF-01 à CONF-08. **Backend Supabase du site non consultable avec le projet connecté** ; politique RLS, fonctions et quotas non vérifiés ; pas de test multi-comptes, pas de diagnostic de fuite.
+- [P0 — Matrice des droits et provenances de sept historiques](P0_MATRICE_PROVENANCE_DROITS_7_HISTORIQUES_2026-11-28.md) : sources, cotes et état de reproduction, sans aucune image intégrée. Les licences de fichiers individuels restent à confirmer avant réutilisation.
+- [Index mutualisé de douze sources proposées](INDEX_SOURCES_MUTUALISEES_2026-11-28.json) : douze entrées de référence associées aux dossiers historiques ; **identifiants provisoires**, non insérés dans le catalogue central des 219 objets/71 notices et non validés comme pièces numériques.
+
+**État des pôles :** COMM-01 = pré-audit front réalisé, contrôles serveur/juridiques P0 **ouverts** ; COMM-02 = matrice de droits constituée, autorisations de reproduction individuelles P0 **ouvertes** ; COMM-03 à COMM-07 **non exécutés par cette passe**, hormis la création de l'index de sources permettant la mutualisation ultérieure. Aucun article conservé n'a été relu une seconde fois ni modifié.
+
+**Conséquence opérationnelle :** avant d'affirmer que des contributions sont privées, contrôler sur le bon backend les privilèges, les règles RLS, les fonctions, les sauvegardes et les durées ; avant d'utiliser une image, vérifier le champ licence de son **exemplaire authentique**, sa provenance et son droit de réutilisation. Ne pas traiter une case à cocher, un avertissement HTML, une source Gallica, une notice Paris Musées ou une photo Commons comme une autorisation générale.
