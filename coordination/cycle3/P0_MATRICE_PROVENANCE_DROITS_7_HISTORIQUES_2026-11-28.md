@@ -54,3 +54,20 @@ Ces identifiants sont proposés pour le **référentiel de sources**, pas comme 
 4. Le pôle transversal `COMM-02` peut mutualiser les vérifications de provenance sans réécrire ARCH-003/004/006/008, ASSO-005/008 ou COL-001 et sans ouvrir une seconde passe.
 
 **Statut :** pré-audit documentaire P0 terminé ; droits de reproduction individuels en attente de preuve ; aucun visuel publié ou remplacé.
+
+## ADDENDUM DOCUMENTAIRE DU 29 NOVEMBRE 2026 — REMPLACE LES ESTIMATIONS DE DROITS CI-DESSUS LORSQU'ELLES DIFFÈRENT
+
+Cette matrice conserve volontairement l'état du préaudit initial du **28 novembre** pour que l'historique soit auditable. Les résultats nouveaux, issus de **notices muséales précises**, sont exposés dans [la passe 2](P0_CONTROLE_NOTICES_PRIMAIRES_DROITS_2026-11-29.md). **Ne plus reprendre comme état actuel** les mentions « licence non recontrôlée » pour les objets identifiés ci-dessous.
+
+| Pièce et cote | Statut actualisé de la licence du fichier | Observation historique et limites |
+|---|---|---|
+| Affiche n°331, 2020.0.36 | **CC0 vérifié dans la notice Paris Musées** | Avis du 15 mai 1871, Guillaume. Les inscriptions annoncées ne sont pas prouvées. [Notice](https://www.parismuseescollections.paris.fr/en/node/928737) |
+| Affiche n°342, 2020.0.154 | **CC0 vérifié dans la notice Paris Musées** | Version contenant le visa de Léo Frankel ; format 79,8 × 51,8 cm ; manifest IIIF 320411248. [Notice](https://parismuseescollections.paris.fr/es/node/928731) |
+| Affiche n°342, 2020.0.155 | **CC0 vérifié dans la notice Paris Musées** | Version datée 18 mai, composition distincte ; format 79,8 × 52 cm ; manifest IIIF 320411249. [Notice](https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/republique-francaise-ndeg-342-liberte-egalite-fraternite-ndeg-342-commune-2) |
+| Portrait Françoise André, PH22310 | **CC0 vérifié dans la notice Paris Musées** | Photographie albuminée Ernest Charles Appert, prise à la prison des Chantiers à Versailles en 1871 ; **pas une scène de club**. [Notice](https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-francoise-andre-epouse-humbert-membre-de-la-commune-1871) |
+| Manifeste n°270, 2-AFF-003190 | **CC0 déclaré sur la page du fichier Commons**, provenance BHVP explicitée, **droits de la reproduction BHVP non recoupés indépendamment** | La page Commons documente la cote d'origine et un fichier mis en ligne en 2024. Comparaison exacte image-scan non faite. [Fichier](https://commons.wikimedia.org/wiki/File:Commune_de_Paris._Manifeste_du_Comit%C3%A9_central_de_l%27Union_des_femmes_pour_la_d%C3%A9fense_de_Paris_et_le_soin_aux_bless%C3%A9s._Affiche._6_mai_1871._n%C2%B0270.jpg) |
+| Affiche n°373, AFF5721 ; scans *Le Prolétaire* | **Droits de fichier non établis** | Source contextuelle / notice bibliographique seulement, aucune image publiée |
+
+**Anomalie documentaire indépendante :** plusieurs champs d'indexation des deux affiches n°342 datent la mort de Nathalie Le Mel en **1871** ; la BnF et la bibliographie concordent sur **1921**. Corriger la valeur du référentiel secondaire lors d'une opération distinctement autorisée, sans altérer la transcription de l'archive de 1871.
+
+**Règle de conservation :** le statut CC0 est un fait de licence pour ces fichiers précis ; **il ne vaut pas décision éditoriale de mise en ligne**. Aucun fichier image n'a été récupéré, comparé pixel à pixel ni intégré. L'original de ce dossier et les sept visas de conservation restent inchangés.
