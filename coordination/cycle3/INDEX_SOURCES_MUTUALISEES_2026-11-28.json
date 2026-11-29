@@ -1,6 +1,6 @@
 {
   "schema": "interstice.index-sources-mutualisees.v0.1",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "portee": "Coordination des sept candidats historiques du lot ; aucune intégration Médiathèque, aucune seconde passe",
   "sources": [
     {
@@ -14,10 +14,17 @@
         "ARCH-004"
       ],
       "etat_consultation": "Notice et transcription référencées dans candidat, image non collationnée ici",
-      "droits": "inconnus_pour_fichier_image",
+      "droits": "CC0_affiche_notice_paris_musees",
       "attention": "N°331 distinct des affiches n°342 et n°373",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "preuve_droits": "https://www.parismuseescollections.paris.fr/en/node/928737",
+      "niveau_verification": "notice_indexee_specifique",
+      "iiif_manifest": "https://apicollections.parismusees.paris.fr/iiif/320411277/manifest",
+      "dimensions_cm": "45.2 x 56.2",
+      "datation_precise": "1871-05-15",
+      "remarque": "Avis XIe signé Guillaume, annonce les inscriptions, pas de registre réel consulté",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-PARIS-MUSEES-AFF342-2020-0-154",
@@ -29,10 +36,16 @@
         "ARCH-004"
       ],
       "etat_consultation": "Notice citée ; comparaison visuelle à réaliser",
-      "droits": "CC0_signale_dans_candidat_non_recontrole",
+      "droits": "CC0_affiche_notice_paris_musees",
       "attention": "Exemplaire distinct de 2020.0.155, pas d'image intégrée",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "preuve_droits": "https://parismuseescollections.paris.fr/es/node/928731",
+      "niveau_verification": "notice_ouverte_en_texte",
+      "iiif_manifest": "https://apicollections.parismusees.paris.fr/iiif/320411248/manifest",
+      "dimensions_cm": "79.8 x 51.8",
+      "remarque": "Visa de Léo Frankel dans la transcription; exemplaire distinct de 2020.0.155; date précise de ce tirage non déduite du second",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-PARIS-MUSEES-AFF342-2020-0-155",
@@ -45,10 +58,17 @@
         "ARCH-003"
       ],
       "etat_consultation": "Notice citée ; date 18 mai à contextualiser",
-      "droits": "CC0_signale_dans_candidat_non_recontrole",
+      "droits": "CC0_affiche_notice_paris_musees",
       "attention": "Exemplaire distinct de 2020.0.154",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "preuve_droits": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/republique-francaise-ndeg-342-liberte-egalite-fraternite-ndeg-342-commune-2",
+      "niveau_verification": "notice_ouverte_en_texte",
+      "iiif_manifest": "https://apicollections.parismusees.paris.fr/iiif/320411249/manifest",
+      "dimensions_cm": "79.8 x 52",
+      "datation_precise_imprimee": "1871-05-18",
+      "remarque": "Transcription datée du 18 mai, commission exécutive, pas identique au tirage Frankel; contradiction réunion 17 / affiche 18 non tranchée",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-PARIS-MUSEES-AFF373-AFF5721",
@@ -78,7 +98,14 @@
       "droits": "inconnus_pour_numerisation",
       "attention": "ISSN papier et numérique différents, même journal",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "niveau_verification": "notice_BnF_indexee",
+      "preuve_bibliographique": "https://catalogue.bnf.fr/ark:/12148/cb328445424",
+      "numerotation": "4 numéros entre 10 et 24 mai 1871",
+      "issn_imprime": "2743-2033",
+      "issn_numerique": "2743-2041",
+      "remarque": "Les numéros ne sont pas encore collationnés intégralement; pas de licence de scan établie",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-PARIS-MUSEES-PH22310",
@@ -90,10 +117,16 @@
         "ARCH-006"
       ],
       "etat_consultation": "Notice citée, identité historique à examiner",
-      "droits": "inconnus_pour_fichier_image",
+      "droits": "CC0_affiche_notice_paris_musees",
       "attention": "Portrait ≠ photographie d'une séance du Club des prolétaires",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "preuve_droits": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-francoise-andre-epouse-humbert-membre-de-la-commune-1871",
+      "niveau_verification": "notice_indexee_specifique",
+      "photographe": "Ernest Charles Appert",
+      "lieu_et_nature": "portrait albuminé à la prison des Chantiers, Versailles, 1871",
+      "remarque": "N'est PAS une photographie de la réunion du Club des prolétaires",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-BHVP-AFF270-2-AFF-003190",
@@ -105,10 +138,14 @@
         "ARCH-008"
       ],
       "etat_consultation": "Exemplaire signalé au catalogue ; transcription/reproduction tierces à distinguer",
-      "droits": "inconnus_pour_scan_et_reproduction_commons",
+      "droits": "CC0_declare_sur_fichier_commons_pas_licence_BHVP_validee",
       "attention": "Non remplacer par affiches du 3 ou 4 mai",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "preuve_droits": "https://commons.wikimedia.org/wiki/File:Commune_de_Paris._Manifeste_du_Comit%C3%A9_central_de_l%27Union_des_femmes_pour_la_d%C3%A9fense_de_Paris_et_le_soin_aux_bless%C3%A9s._Affiche._6_mai_1871._n%C2%B0270.jpg",
+      "niveau_verification": "page_fichier_commons_indexee_avec_metadonnees_BHVP",
+      "remarque": "Page Commons indique fichier CC0, cote BHVP et provenance. Concordance visuelle, auteur de la reproduction et conditions BHVP à contrôler avant intégration",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-LOC-NAACP-PRELUDE",
@@ -124,7 +161,11 @@
       "droits": "aucun_fichier_image_selectionne",
       "attention": "Contexte commun, faits Niagara et soutien Wells distincts",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "niveau_verification": "notice_institutionnelle_LoC_indexee",
+      "preuve_bibliographique": "https://www.loc.gov/exhibits/naacp/prelude.html",
+      "remarque": "29 hommes au début 1905, invitation des femmes en 1906, dissolution en 1910 selon LoC; appartenance effective de chacune et procédure de vote non prouvées",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-BHVP-MARCEL-CERF-4-MS-FS-23-010",
@@ -139,7 +180,11 @@
       "droits": "non_etablis",
       "attention": "Ne pas prétendre avoir consulté le contenu du fonds",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "niveau_verification": "reference_CCF_R_BNF_indexee",
+      "preuve_bibliographique": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004b1599551",
+      "remarque": "Cote de dossier La Marmite présente dans arborescence du fonds; contenu des pièces non consulté",
+      "controle_date": "2026-11-29"
     },
     {
       "id": "SRC-MACOMMUNE-LA-MARMITE-1868",
@@ -191,13 +236,19 @@
     "identifiants_proposes": 12,
     "dossiers_historiques": 7,
     "images_importees": 0,
-    "licences_individuelles_verifiees_par_cet_audit": 0
+    "licences_individuelles_verifiees_par_cet_audit": 4,
+    "licences_CCO_declarees_sur_notices_precises": 4,
+    "reproductions_autorisees_editorialement": 0
   },
   "regles": [
     "Ces IDs sont nouveaux dans ce fichier et ne sont pas déclarés créés dans le catalogue central des 219 objets/71 notices.",
     "Une source citée dans deux dossiers n'est pas deux pièces différentes.",
     "La cote et les crédits photo sont à rapprocher de l'exemplaire exact ; si l'authenticité ou les droits sont incertains, ne pas afficher d'image.",
     "Ne pas déduire une licence d'une date ancienne de publication ou d'une fiche publique.",
-    "Le présent index ne clôt aucune des huit recherches ouvertes par dossier."
-  ]
+    "Le présent index ne clôt aucune des huit recherches ouvertes par dossier.",
+    "Quatre licences CC0 sont relevées dans les notices exactes de Paris Musées au 29/11/2026, mais aucune reproduction n'a été validée éditorialement ni intégrée.",
+    "Un marquage CC0 sur une page Commons n'est pas la preuve indépendante de l'ensemble de la chaîne de droits du fichier numérique BHVP."
+  ],
+  "version": "0.2",
+  "historique_ajouts": "Complément du 29 novembre : quatre notices de Paris Musées avec CC0 exact, deux IIIF distincts pour n°342, portrait PH22310 correctement qualifié, fichier 270 Commons, preuves BnF/LoC/CCFr ; aucune intégration visuelle ni vérification exhaustive."
 }
