@@ -86,3 +86,13 @@ La Relieuse a exécuté un **pré-audit de coordination** sur les risques P0. Li
 **État des pôles :** COMM-01 = pré-audit front réalisé, contrôles serveur/juridiques P0 **ouverts** ; COMM-02 = matrice de droits constituée, autorisations de reproduction individuelles P0 **ouvertes** ; COMM-03 à COMM-07 **non exécutés par cette passe**, hormis la création de l'index de sources permettant la mutualisation ultérieure. Aucun article conservé n'a été relu une seconde fois ni modifié.
 
 **Conséquence opérationnelle :** avant d'affirmer que des contributions sont privées, contrôler sur le bon backend les privilèges, les règles RLS, les fonctions, les sauvegardes et les durées ; avant d'utiliser une image, vérifier le champ licence de son **exemplaire authentique**, sa provenance et son droit de réutilisation. Ne pas traiter une case à cocher, un avertissement HTML, une source Gallica, une notice Paris Musées ou une photo Commons comme une autorisation générale.
+
+## Passe documentaire du 29 novembre 2026 — progression des notices et droits
+
+Le pôle **COMM-02** s'appuie désormais sur un [contrôle de sources primaires daté](P0_CONTROLE_NOTICES_PRIMAIRES_DROITS_2026-11-29.md) et sur la [matrice P0 mise à jour par addendum](P0_MATRICE_PROVENANCE_DROITS_7_HISTORIQUES_2026-11-28.md). L'[index des douze sources](INDEX_SOURCES_MUTUALISEES_2026-11-28.json) indique désormais les liens et cotes de quatre objets dont la notice **affiche CC0** (affiche 331, deux exemplaires de 342, portrait PH22310), les manifestes IIIF distincts des deux tirages n°342, et les éléments documentaires BnF/LoC/CCFr.
+
+Le fichier Commons du manifeste n°270 comporte une déclaration CC0 et renvoie à la BHVP, sans que la concordance du scan avec l'objet d'origine ait été contrôlée visuellement ; sa réutilisation éditoriale reste non autorisée. Les autres droits restent à établir.
+
+**Nouvelle anomalie tracée :** indexation erronée du décès de Nathalie Le Mel en 1871 sur des notices de l'affiche n°342, alors que les sources biographiques indiquent 1921. Ce contrôle n'a pas rouvert la fiche ARCH-004 ni le visa de conservation.
+
+**Limites inchangées :** COMM-01 (backend confidentiel) reste bloqué ; aucune intégration d'image, modification des textes, nouvelle publication, fusion, deuxième passe ou contrôle juridique final n'a eu lieu. Les sources documentaires ont progressé, pas l'autorisation de publier.
