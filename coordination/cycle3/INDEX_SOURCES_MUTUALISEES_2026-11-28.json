@@ -1,6 +1,6 @@
 {
   "schema": "interstice.index-sources-mutualisees.v0.1",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "portee": "Coordination des sept candidats historiques du lot ; aucune intégration Médiathèque, aucune seconde passe",
   "sources": [
     {
@@ -24,7 +24,12 @@
       "dimensions_cm": "45.2 x 56.2",
       "datation_precise": "1871-05-15",
       "remarque": "Avis XIe signé Guillaume, annonce les inscriptions, pas de registre réel consulté",
-      "controle_date": "2026-11-29"
+      "controle_date": "2026-11-29",
+      "consultation_texte_niveau": "notice_museale_transcrite_N1",
+      "date_imprimee": "1871-05-15",
+      "visa": "Guillaume, délégué municipal",
+      "limite": "Annonce d'inscriptions; aucun registre conservé consulté",
+      "maj_date": "2026-11-30"
     },
     {
       "id": "SRC-PARIS-MUSEES-AFF342-2020-0-154",
@@ -45,7 +50,12 @@
       "iiif_manifest": "https://apicollections.parismusees.paris.fr/iiif/320411248/manifest",
       "dimensions_cm": "79.8 x 51.8",
       "remarque": "Visa de Léo Frankel dans la transcription; exemplaire distinct de 2020.0.155; date précise de ce tirage non déduite du second",
-      "controle_date": "2026-11-29"
+      "controle_date": "2026-11-29",
+      "consultation_texte_niveau": "notice_museale_N1_avec_elision",
+      "mention_sur_numero_imprimeur": "1",
+      "visa_delegue": "Léo Frankel",
+      "limite": "Passage central de la notice abrégé entre crochets, n'atteste pas seule aujourd'hui mercredi 17 mai; comparer avec transcription secondaire 1874",
+      "maj_date": "2026-11-30"
     },
     {
       "id": "SRC-PARIS-MUSEES-AFF342-2020-0-155",
@@ -68,7 +78,12 @@
       "dimensions_cm": "79.8 x 52",
       "datation_precise_imprimee": "1871-05-18",
       "remarque": "Transcription datée du 18 mai, commission exécutive, pas identique au tirage Frankel; contradiction réunion 17 / affiche 18 non tranchée",
-      "controle_date": "2026-11-29"
+      "controle_date": "2026-11-29",
+      "consultation_texte_niveau": "notice_museale_transcrite_N1",
+      "mention_sur_numero_imprimeur": "2",
+      "date_imprimee": "1871-05-18",
+      "limite": "Pas de visa Frankel dans la transcription .155, distinct de .154; pas de collation des images IIIF",
+      "maj_date": "2026-11-30"
     },
     {
       "id": "SRC-PARIS-MUSEES-AFF373-AFF5721",
@@ -83,7 +98,22 @@
       "droits": "inconnus_pour_fichier_image",
       "attention": "Ne pas substituer à n°331",
       "reproduction_autorisee_par_cet_audit": false,
-      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE"
+      "statut_fiche": "PROPOSITION_INDEX_SANS_NOUVELLE_RECHERCHE",
+      "consultation_texte_niveau": "notice_museale_transcrite_N1",
+      "date_imprimee": "1871-05-20",
+      "date_reunion_annoncee": "1871-05-21 13:00",
+      "lieu_annonce": "Mairie du IVe arrondissement, salle des Fêtes",
+      "signatures_selon_notice": [
+        "Nathalie Le Mel",
+        "Jarry",
+        "Aline Jacquier",
+        "Blanche Lefèvre",
+        "Marceline Leloup",
+        "Adèle Gauvin",
+        "Élisabeth Dmitrieff"
+      ],
+      "limite": "Gauvin mentionnée et non Collin; la tenue de la réunion n'est pas prouvée",
+      "maj_date": "2026-11-30"
     },
     {
       "id": "SRC-BNF-PROLETAIRE-CB328445424",
@@ -105,7 +135,31 @@
       "issn_imprime": "2743-2033",
       "issn_numerique": "2743-2041",
       "remarque": "Les numéros ne sont pas encore collationnés intégralement; pas de licence de scan établie",
-      "controle_date": "2026-11-29"
+      "controle_date": "2026-11-29",
+      "consultation_texte_niveau": "catalogue_N3_sans_facsimile_lu",
+      "numero_dates": [
+        "1871-05-10",
+        "1871-05-15",
+        "1871-05-19",
+        "1871-05-24"
+      ],
+      "exemplaires_BnF": [
+        "NUMP-22102 numérique",
+        "FOL-JO-213 (AI), Arsenal, numéros 1–4",
+        "MICR D-498 (107), microfilm"
+      ],
+      "exemplaires_Sussex": {
+        "url": "https://www.sussex.ac.uk/library/speccoll/collection_catalogues/commune.html",
+        "gerant_indique": "Paul Durand",
+        "no_1": "microfilm M 1291",
+        "no_2": "un exemplaire dans un volume relié",
+        "no_3": "deux exemplaires",
+        "statut": "indications de catalogue, pas signatures collationnées"
+      },
+      "pdf_4_numeros_signalé": "https://macommunedeparis.com/wp-content/uploads/2016/06/leproletaire.pdf",
+      "pdf_lu": false,
+      "limite": "PDF non accessible dans la passe du 30/11, aucun numéro ni page collationné",
+      "maj_date": "2026-11-30"
     },
     {
       "id": "SRC-PARIS-MUSEES-PH22310",
@@ -145,7 +199,14 @@
       "preuve_droits": "https://commons.wikimedia.org/wiki/File:Commune_de_Paris._Manifeste_du_Comit%C3%A9_central_de_l%27Union_des_femmes_pour_la_d%C3%A9fense_de_Paris_et_le_soin_aux_bless%C3%A9s._Affiche._6_mai_1871._n%C2%B0270.jpg",
       "niveau_verification": "page_fichier_commons_indexee_avec_metadonnees_BHVP",
       "remarque": "Page Commons indique fichier CC0, cote BHVP et provenance. Concordance visuelle, auteur de la reproduction et conditions BHVP à contrôler avant intégration",
-      "controle_date": "2026-11-29"
+      "controle_date": "2026-11-29",
+      "consultation_texte_niveau": "catalogue_et_transcription_secondaire_N2_N3",
+      "piste_a_ne_pas_amalgamer": {
+        "source": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004a1948995",
+        "note": "Folio 127 classé 7 mai dans un fonds d'affiches ; identification exacte et nature de la date à vérifier, pas une preuve de modification de la date imprimée n°270"
+      },
+      "limite": "Pas de lecture directe du scan BHVP, FICEDL transcrit 1874",
+      "maj_date": "2026-11-30"
     },
     {
       "id": "SRC-LOC-NAACP-PRELUDE",
@@ -247,8 +308,10 @@
     "Ne pas déduire une licence d'une date ancienne de publication ou d'une fiche publique.",
     "Le présent index ne clôt aucune des huit recherches ouvertes par dossier.",
     "Quatre licences CC0 sont relevées dans les notices exactes de Paris Musées au 29/11/2026, mais aucune reproduction n'a été validée éditorialement ni intégrée.",
-    "Un marquage CC0 sur une page Commons n'est pas la preuve indépendante de l'ensemble de la chaîne de droits du fichier numérique BHVP."
+    "Un marquage CC0 sur une page Commons n'est pas la preuve indépendante de l'ensemble de la chaîne de droits du fichier numérique BHVP.",
+    "Les dates et noms du musée proviennent des transcriptions cataloguées, pas d'une comparaison directe du papier ou des images IIIF.",
+    "Une référence de fonds Sussex, Gallica ou PDF Audin ne vaut pas lecture de la page / colonne du périodique."
   ],
-  "version": "0.2",
-  "historique_ajouts": "Complément du 29 novembre : quatre notices de Paris Musées avec CC0 exact, deux IIIF distincts pour n°342, portrait PH22310 correctement qualifié, fichier 270 Commons, preuves BnF/LoC/CCFr ; aucune intégration visuelle ni vérification exhaustive."
+  "version": "0.3",
+  "historique_ajouts": "Complément du 29 novembre : quatre notices de Paris Musées avec CC0 exact, deux IIIF distincts pour n°342, portrait PH22310 correctement qualifié, fichier 270 Commons, preuves BnF/LoC/CCFr ; aucune intégration visuelle ni vérification exhaustive. Complément du 30 novembre : confrontation des transcriptions de quatre affiches, 17/18 mai non résolu, acte n°373 et réunion prévue le 21 mai, Sussex (gérant Paul Durand) et PDF du Prolétaire toujours non lu, possible variante CCFr 7 mai à authentifier."
 }
