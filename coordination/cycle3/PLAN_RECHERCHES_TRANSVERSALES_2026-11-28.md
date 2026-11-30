@@ -96,3 +96,13 @@ Le fichier Commons du manifeste n°270 comporte une déclaration CC0 et renvoie 
 **Nouvelle anomalie tracée :** indexation erronée du décès de Nathalie Le Mel en 1871 sur des notices de l'affiche n°342, alors que les sources biographiques indiquent 1921. Ce contrôle n'a pas rouvert la fiche ARCH-004 ni le visa de conservation.
 
 **Limites inchangées :** COMM-01 (backend confidentiel) reste bloqué ; aucune intégration d'image, modification des textes, nouvelle publication, fusion, deuxième passe ou contrôle juridique final n'a eu lieu. Les sources documentaires ont progressé, pas l'autorisation de publier.
+
+## 30 novembre 2026 — contrôle documentaire des transcriptions et de la presse (COMM-02/COMM-03/COMM-04)
+
+Livrable vérifiable : [P0 — Confrontation des transcriptions et catalogues](P0_CONFRONTATION_TRANSCRIPTIONS_CATALOGUES_2026-11-30.md). Les [douze fiches de source de l'index](INDEX_SOURCES_MUTUALISEES_2026-11-28.json) ont été complétées sans changer leur statut provisoire.
+
+**Réalisé** : comparaison de la formulation des candidates ARCH-003 et ARCH-004 aux transcriptions des notices Carnavalet (affiche n°331, les deux tirages n°342, affiche n°373), rapprochement du plan de conservation des quatre numéros du *Prolétaire* avec la BnF, l'université du Sussex et l'étude de Michèle Audin. Écart de source documenté sur la réunion annoncée le 17 mai versus le 18 mai imprimé dans un autre état ; différence de signatures Collin/Gauvin n'établissant pas de modification de la commission ; alerte sur FICEDL (1874) et classement d'un folio au 7 mai dans un inventaire CCFr, sans extrapolation.
+
+**Non réalisé** : affichage direct des images IIIF, lecture du PDF des quatre fascicules (l'accès a échoué), collation page/colonne des journaux, comparaison visuelle des affiches, consultation de procès-verbaux prouvant la tenue des réunions. Le niveau d'accès reste **N1 notice transcrite**, **N2 transcription secondaire**, ou **N3 catalogue**, jamais N4 fac-similé directement lu.
+
+**Conséquence** : les critères P0 de preuves et de droits ne sont pas levés, aucune autorisation de publier ou de reproduire un fac-similé n'a été délivrée. COMM-03 et COMM-04 ont désormais des sources et contradictions mieux repérées, **sans nouvelle passe éditoriale des dossiers conservés**. Une future mission de collation des fichiers d'origine devra viser les exemplaires exacts, la pagination des quatre fascicules et les conditions réelles d'accès.
