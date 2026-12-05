@@ -170,3 +170,21 @@ Q1 transfert/CI/PR, Q2 affichage des outils Médiathèque, Q3 distinction des de
 | `D-C25-ED-01` | **Option B :** lancer la préparation de relectures éditoriales par lots | Même réponse directe de Zout, 14 novembre 2026 | Autorise tri, fiches de relecture, confrontation des sources/Wikipédia, identification des droits et blocages ; **aucun visa automatique** ; 219 objets C07 non autorisés, neuf textes R6 au statut documentaire bloqué et dix notices médias candidates demeurent fermés à la publication |
 
 **Condition commune :** un contrôle technique réussi n'est pas une validation éditoriale ou juridique. La réception Android 16/16 concerne l'aperçu privé testé dont le SHA reste non établi. Les états `candidat`, `vérifié`, `validé humainement`, `intégré` et `publié` ne se substituent pas les uns aux autres.
+
+
+## Reprise du 5 décembre 2026 — architecture, sécurité, rangement
+
+| ID | Décision directe de Zout | Statut | Source | Remplacements, portée et limites |
+| --- | --- | --- | --- | --- |
+| `D-2026-12-05-NAV7-01` | **NAV7 est l'architecture de référence : six portes (Faire Ensemble, Encyclopédie des communs, Archives des communs, Médiathèque des communs, Atlas des communs, La Vigie de la Faille) et le Manifeste à part.** Les sept Parcours restent secondaires, PAR-005 bloqué. | `DECIDEE` | Réponse de Zout à une carte de décision, reprise du 5 décembre 2026 (projet Claude « Interstice X La Faille Noire ») | Remplace `D-C09-002` (quatre portes, grille 2 × 2) et `D-C09-011` (Atlas dans l'Encyclopédie) ; précise `D-C09-003` à `D-C09-006` (noms conservés) ; confirme la décision 6 portes du 10 nov. (QCM 46/46, Q01 = C) et le schéma NAV7 du 11–13 nov., qui n'étaient pas inscrits ici. Choix d'architecture seulement : ni fusion, ni publication, ni levée de réserve. L'ordre des portes à l'écran reste celui du contrat de navigation de la chaîne. Accessibilité sur appareil réel encore à vérifier. |
+| `D-2026-12-05-SEC-01` | Corrections de sécurité autorisées : désactiver le workflow Facteur C10 ; fermer les issues #97 à #113 ; fermer les PR #114 et #188 (branches gardées) ; retirer les liens Google Docs des commentaires des PR #43 et #44 et l'adresse Supabase du corps de #186 | `DECIDEE`, exécutée | Accord de Zout « Ok va y », 5 décembre 2026, 11 h 33 UTC | Originaux gardés hors dépôt, en privé. Aucune branche supprimée, aucun historique réécrit. Restent à faire par Zout : purger l'historique d'édition de ces commentaires sur GitHub. |
+| `D-2026-12-05-SEC-02` | Protéger `main` par un ruleset : PR obligatoire (0 approbation, compatible avec un usage depuis Android), pas de push forcé, pas de suppression, aucun contournement | `DECIDEE`, exécutée par Zout | Ruleset « Main » créé par Zout le 5 décembre 2026, vérifié actif le même jour | Complète `D-C09-010`. Protège seulement la branche par défaut. Le secret `OPENAI_API_KEY` n'est plus visible pour Zout, ce qui n'est pas vérifiable par l'API depuis la session. |
+
+### Index des remplacements (ajout du 5 décembre 2026)
+- `D-C09-002` « quatre portes égales, grille 2 × 2 » → **REMPLACÉE** par `D-2026-12-05-NAV7-01`.
+- `D-C09-011` « Atlas élément de l'Encyclopédie, pas une cinquième porte » → **REMPLACÉE** : l'Atlas des communs est une porte de NAV7 ; il garde sa carte interactive, son identité et ses fonctionnalités.
+- Organigramme V2 du 3 novembre (`coordination/v2/work-c02-01/01_ORGANIGRAMME_V2.md`, « Carte des communs », « Entraide ») → **historique**.
+- `coordination/JOURNAL_COMMUN.md` → **archive** (arrêté au 1er novembre) ; l'état courant est dans `ETAT.md`.
+
+### Question ouverte (pas une décision de Zout)
+- **Rangement des branches et des PR** : plan proposé le 5 décembre 2026 (catégories chaîne / à relire / doublon / obsolète, tags `archive/2026-12/…`, fermeture de 123 PR, aucune suppression). Statut `PROPOSITION` : rien n'est exécuté sans accord explicite. Si Zout l'adopte, ajouter ici une entrée `D-2026-12-05-RANGEMENT-01` qui précise exactement ce qui est autorisé (tags, fermetures, et à part l'éventuel retrait des noms de branches).
