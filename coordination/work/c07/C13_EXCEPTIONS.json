@@ -7,7 +7,15 @@
     "coordination/agents/demande_relieuse_c11.py": "2f6e57bae431a2fb5f4dc41c336891a2260aed66",
     "coordination/agents/test_demande_relieuse_c11.py": "4752fce0dd75d23ef333fded4a0013c35e96c5d2",
     "coordination/agents/test_pont_relieuse_c12.py": "53cdf24a759ae9786fbbc07e7dc29ceb12bc2c69",
-    "manifeste-v2-5.html": "2875e47c2ce3746311cb06f66b44dc337dea193c"
+    "manifeste-v2-5.html": "2875e47c2ce3746311cb06f66b44dc337dea193c",
+    ".github/workflows/wiki-markdown-inventory.yml": "c87874f4f491dced6af565aaf8f11294c014050b",
+    "README.md": "07cb304e730993b9380c10644acedd0930f4b62d",
+    "moderation.html": "1ed01a24a171c7bd66f469378d7a21b14e364b09",
+    "moderation.js": "021609ae5057c2fc59ca540cdc10714d3223834d",
+    "proposer-article.html": "843d9a0316370483827ab22c565de0e1f94cba4d",
+    "ressources.js": "f2bf3971ae11fb5b03e1aca70269332f80d102af",
+    "revue-articles-wiki.html": "c9c319ceddd9da8f5f1912d9e3d6abba9ce3bcdb",
+    "script.js": "78772b4eaea49898059475ca7f05967d4543c65d"
   },
   "qa_blobs": {
     "scripts/r6-preservation-check.py": "74e26c73fe0f618aa94ad7056bc926d555e596af",
@@ -53,5 +61,21 @@
       },
       "reason": "Preserve published main manifest privacy label and reconcile existing preservation checker; exception path sets unchanged. C12/C13 candidate workflow remains unconditionally false and opt-in guards retained. No publication or activation authorized."
     }
-  ]
+  ],
+  "pr207_reviewed_updates": {
+    "pr": 207,
+    "decision": "Zøüt, carte de décision du 7 déc. 2026, choix « Oui, prépare le commit »",
+    "paths": [
+      ".github/workflows/wiki-markdown-inventory.yml",
+      "README.md",
+      "moderation.html",
+      "moderation.js",
+      "proposer-article.html",
+      "ressources.js",
+      "revue-articles-wiki.html",
+      "script.js"
+    ],
+    "reason": "Hébergement libre : retirer Supabase et jsDelivr des pages publiques (formulaires suspendus sans envoi), retirer l'envoi Supabase du workflow d'inventaire, licences dans README. Aucun changement de navigation, de SVG ni de contenu éditorial.",
+    "publication_authorized": false
+  }
 }

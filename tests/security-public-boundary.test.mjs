@@ -62,7 +62,10 @@ for(const unsafe of [false,true])test('inventaire documentaire hors réseau : '+
 }));
 test('le contrôle export précède tout envoi et ne change pas les permissions CI',async()=>{
   const workflow=await readFile('.github/workflows/wiki-markdown-inventory.yml','utf8');
-  assert.ok(workflow.indexOf('public-boundary.mjs content artifacts')<workflow.indexOf('node scripts/submit-wiki-inventory.mjs'));
+  assert.ok(workflow.includes('public-boundary.mjs content artifacts'));
+  // L'envoi vers Supabase a été retiré : aucune étape ne doit plus transmettre l'inventaire hors du dépôt.
+  assert.equal(workflow.includes('node scripts/submit-wiki-inventory.mjs'),false);
+  assert.equal(workflow.includes('id-token: write'),false);
   const disabled=await readFile('.github/workflows/pont-relieuse-lectrice-c12.yml','utf8');assert.ok(disabled.includes("    if: ${{ false }}") || disabled.includes("    if: ${{ false && startsWith(github.event.issue.title, '[RELIEUSE-LECTRICE]') && github.event.issue.user.login == github.repository_owner }}"));
 });
 
