@@ -18,7 +18,7 @@ Le formulaire prépare un **brouillon local**. Aucune contribution n'est encore 
 
 Modifier le code via des branches et des pull requests. Ne jamais publier de secrets ou de données personnelles dans le dépôt.
 
-La licence libre définitive sera proposée à la future assemblée ; un dépôt public ne constitue pas à lui seul une licence libre.
+Licences (décision du 7 décembre 2026) : code sous AGPL-3.0-or-later, textes sous CC BY-SA 4.0, contenus de tiers sous leurs propres droits. Voir [LICENCE.md](LICENCE.md).
 
 ## Connaissances et Wikipédia
 
