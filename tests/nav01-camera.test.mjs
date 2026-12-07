@@ -23,8 +23,17 @@ test('C08 keeps the emergency stop and exact reviewed C13 exceptions',async()=>{
     'coordination/agents/pont_relieuse_c12.py',
     'coordination/agents/test_demande_relieuse_c11.py',
     'coordination/agents/test_pont_relieuse_c12.py',
-    'manifeste-v2-5.html'
-  ]);
+    'manifeste-v2-5.html',
+    // PR 207 (hébergement libre), décision de Zøüt du 7 déc. 2026
+    '.github/workflows/wiki-markdown-inventory.yml',
+    'README.md',
+    'moderation.html',
+    'moderation.js',
+    'proposer-article.html',
+    'ressources.js',
+    'revue-articles-wiki.html',
+    'script.js'
+  ].sort());
   assert.equal(manifest.c07_security_privacy_exception?.expected_blob,'a0666733cf60062c6d4b8fab586490568f24d8c5');
   assert.equal(manifest.c07_security_privacy_exception?.publication_authorized,false);
   assert.deepEqual(Object.keys(manifest.qa_blobs),['scripts/r6-preservation-check.py','tests/r6-int01-convergence.browser.test.mjs']);
