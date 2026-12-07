@@ -284,7 +284,7 @@ function renderDoor(id, section = null) {
     }
   }
   if(id!=='archives'&&door.legacy){
-    const source = link('Consulter l’index existant ↗','https://zoutifrutti.github.io/Interstice/'+door.legacy,'external');
+    const source = link('Consulter l’index existant ↗',''+door.legacy,'external');
     source.target='_blank';source.rel='noopener noreferrer';
     const archive = element('div',undefined,'legacy-access');
     archive.append(element('p',id==='entraide'?'Retrouver les outils et accès existants':'Accès à l’index existant'),source);panelBody.append(archive);

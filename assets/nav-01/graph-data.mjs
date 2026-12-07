@@ -552,7 +552,7 @@ export const DOCUMENTS = Object.freeze({manifeste: {title:"Le manifeste V2.5", f
 export const COLLECTIVE_TOOLS_OBSERVED_ON = '2026-11-05';
 export const COLLECTIVE_TOOLS_NOTICE = 'Les formulaires historiques restent consultables, mais les envois de propositions, de ressources et d’articles sont actuellement suspendus. N’y saisis pas de données personnelles.';
 export const COLLECTIVE_TOOLS = Object.freeze([
-  {id:'propositions',title:'Consulter les propositions',url:'https://zoutifrutti.github.io/Interstice/index.html#propositions',status:'Propositions déjà publiées',detail:'Accès à la liste publique ; aucune nouvelle publication automatique.'},
-  {id:'proposer',title:'Préparer une proposition',url:'https://zoutifrutti.github.io/Interstice/index.html#proposer',status:'Envois suspendus',detail:'Le formulaire historique est visible ; il ne peut pas enregistrer de nouvelle proposition actuellement.'},
-  {id:'participer',title:'Participer au projet',url:'https://zoutifrutti.github.io/Interstice/participer.html',status:'Informations sur le projet',detail:'Les formulaires reliés à cette page restent soumis à la suspension des envois.'}
+  {id:'propositions',title:'Consulter les propositions',url:'index.html#propositions',status:'Propositions déjà publiées',detail:'Accès à la liste publique ; aucune nouvelle publication automatique.'},
+  {id:'proposer',title:'Préparer une proposition',url:'index.html#proposer',status:'Envois suspendus',detail:'Le formulaire historique est visible ; il ne peut pas enregistrer de nouvelle proposition actuellement.'},
+  {id:'participer',title:'Participer au projet',url:'participer.html',status:'Informations sur le projet',detail:'Les formulaires reliés à cette page restent soumis à la suspension des envois.'}
 ]);

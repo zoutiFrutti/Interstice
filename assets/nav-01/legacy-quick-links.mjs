@@ -151,5 +151,5 @@ export const LEGACY_QUICK_LINKS = Object.freeze([
     "collection_state": "suspended"
   }
 ]);
-export function quickLinkHref(item){return 'https://zoutifrutti.github.io/Interstice/'+item.href;}
+export function quickLinkHref(item){return ''+item.href;}
 export function quickLinksFor(door,submenu=null){return LEGACY_QUICK_LINKS.filter(item=>item.door===door&&(!submenu||item.submenu===submenu||item.submenu==='*'));}
