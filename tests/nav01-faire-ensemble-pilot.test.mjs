@@ -57,7 +57,8 @@ test('réception simulée : pending seulement, aucune publication',async()=>{
 test('patch applicable au seul frontend propositions, confirmé avant reset',async()=>{
  const folder=mkdtempSync(join(tmpdir(),'interstice-pilot-'));
  try{
-  copyFileSync(new URL('script.js',root),join(folder,'script.js'));
+  // script.js public n'appelle plus Supabase : le patch pilote s'applique à la version historique archivée.
+  copyFileSync(new URL('coordination/work/c07/faire-ensemble-pilot/script.historique.js',root),join(folder,'script.js'));
   execFileSync('git',['apply',new URL('coordination/work/c07/faire-ensemble-pilot/frontend.diff',root).pathname],{cwd:folder});
   const patched=readFileSync(join(folder,'script.js'),'utf8');
   async function run(reply,double=false){
